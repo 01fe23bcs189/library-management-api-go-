@@ -1,72 +1,72 @@
-*# LibTrack – Library Book Management System API*
+# 📚 LibTrack – Library Management System API
+
+![Go](https://img.shields.io/badge/Go-1.22-blue)
+![Framework](https://img.shields.io/badge/Framework-Gin-green)
+![Status](https://img.shields.io/badge/Status-Active-success)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 
+## 🚀 Overview
 
-*## 📌 Overview*
+**LibTrack** is a RESTful API built using **Go** and **Gin Framework** for managing library operations.
 
-*LibTrack is a REST API built using Go and Gin framework.*
+It allows:
+- 📖 Add books
+- 👩‍🎓 Checkout books
+- 🔄 Return books
+- 💰 Automatic fine calculation for late returns
 
-*It allows librarians to manage books, students to checkout and return books, and automatically calculates fine for late returns.*
+## 🛠 Tech Stack
 
-
-
-*## 🚀 Features*
-
-*- View all books*
-
-*- Add new books*
-
-*- Checkout books*
-
-*- Return books*
-
-*- Automatic fine calculation (₹10 per day)*
+- **Language:** Go
+- **Framework:** Gin
+- **Architecture:** REST API
+- **Testing Tool:** Postman
+- **Version Control:** Git & GitHub
 
 
+## 📂 Project Structure
 
-*## 🛠 Tech Stack*
-
-*- Go (Golang)*
-
-*- Gin Web Framework*
-
-*- REST Architecture*
-
+libtrack/
+│── main.go
+│── go.mod
+│── go.sum
+│── README.md
 
 
-*## ▶️ How to Run*
+## 📌 API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST   | /books        | Add new book |
+| GET    | /books        | Get all books |
+| POST   | /checkout     | Checkout a book |
+| POST   | /return       | Return a book |
+
+## ▶️ How to Run
+
+bash
+go run main.go
 
 
-
-*1. go mod tidy*
-
-*2. go run main.go*
-
-*3. Server runs on http://localhost:8080*
+Server runs on:
+```
+http://localhost:8080
+```
 
 
+## 🎯 Features
 
-*## 📬 API Endpoints*
+- Clean REST architecture
+- In-memory data storage
+- Automatic fine calculation
+- JSON request/response handling
+
+## 👩‍💻 Author
+
+**Aishwarya Talikoti**  
+Computer Science Student  
+KLE Technological University  
 
 
-
-*GET /books*  
-
-*POST /books*  
-
-*POST /checkout/:id*  
-
-*POST /return/:id*  
-
-
-
-*## 🔮 Future Improvements*
-
-*- Database integration (PostgreSQL)*
-
-*- Reservation queue*
-
-*- User authentication*
-
-*- Concurrent checkout handling*
-
+⭐ If you like this project, give it a star!
